@@ -96,7 +96,7 @@ Student-Enrollment-Form-JPDB/
 ##  How to Run Project
 
 1. Clone repository
-git clone https://github.com/your-username/student-enrollment-jpdb.git
+git clone https://github.com/Abhishek3561/Student-Enrollment-Form
 
 
 2. Open project folder
@@ -117,6 +117,6 @@ git clone https://github.com/your-username/student-enrollment-jpdb.git
 ## Author
 Abhishek Tyagi  
 
-GitHub: https://github.com/your-username  
+GitHub: https://github.com/Abhishek3561
 
 ---
